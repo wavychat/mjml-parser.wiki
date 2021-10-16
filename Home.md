@@ -21,11 +21,11 @@ Parse MJML files as templates and add variables to make them customizable.
 
 ## Table of Content
 
-[Home](https://github.com/wavychat/mjml-parser/wiki)
-[Installation](https://github.com/wavychat/mjml-parser/wiki/1.-Installation)
-[Quick Start](https://github.com/wavychat/mjml-parser/wiki/2.-Quick-Start)
-[Options](https://github.com/wavychat/mjml-parser/wiki/3.-Options)
-[Generate HTML](https://github.com/wavychat/mjml-parser#generate-html)
+[Home](https://github.com/wavychat/mjml-parser/wiki)\
+[Installation](https://github.com/wavychat/mjml-parser/wiki/1.-Installation)\
+[Quick Start](https://github.com/wavychat/mjml-parser/wiki/2.-Quick-Start)\
+[Options](https://github.com/wavychat/mjml-parser/wiki/3.-Options)\
+[Generate HTML](https://github.com/wavychat/mjml-parser#generate-html)\
 [Typescript support](https://github.com/wavychat/mjml-parser/wiki/4.-Typescript)
 
 
